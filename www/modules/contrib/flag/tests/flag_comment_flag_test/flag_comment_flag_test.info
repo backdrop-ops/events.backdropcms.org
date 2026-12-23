@@ -7,7 +7,7 @@ hidden = TRUE
 dependencies[] = flag
 dependencies[] = comment
 
-; Added by Backdrop CMS packaging script on 2026-06-10
+; Added by Backdrop CMS packaging script on 2026-07-22
 project = flag
-version = 1.x-3.7.2
-timestamp = 1781099589
+version = 1.x-3.7.4
+timestamp = 1784746542
